@@ -1,6 +1,7 @@
-1. Implement convolution UI to convolve signals with filter kernels and then implement basic filters
-   a. Convolution UI should load signal and kernel
-   b. Signal will be convolved with filter kernel and output will be displayed in a separate control.
+1. Implement convolution UI to convolve signals with filter kernels and then implement basic filters   
+   a. Convolution UI should load signal and kernel   
+   b. Signal will be convolved with filter kernel and output will be displayed in a separate control.   
+   c. The convolution UI will be used to confirm the output from the FFT convolution when that is written
 
 2. Split signal and synthesis views into separate views so the synthesis can be clearly seen in relation to the signal. Make overlay on one graph an option
 
