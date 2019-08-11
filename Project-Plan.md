@@ -1,10 +1,12 @@
-1. Split signal and synthesis views into separate views so the synthesis can be clearly seen in relation to the signal. Make overlay on one graph an option
+1. Implement convolution UI to convolve signals with filter kernels and then implement basic filters
+   a. Convolution UI should load signal and kernel
+   b. Signal will be convolved with filter kernel and output will be displayed in a separate control.
 
-2. Fix histogram (I don't think in FFT mode that it is showing the frequency breakdown correctly)
+2. Split signal and synthesis views into separate views so the synthesis can be clearly seen in relation to the signal. Make overlay on one graph an option
 
-3. Implement high/low pass filtering for FFT
+4. Implement high/low pass filtering for FFT
 
-4. Implement notch filtering for FFT
+5. Implement notch filtering for FFT
 
-5. Break out signal processor into streaming process that opens a streaming in and out set of sockets and provides a REST api to control filtering and get statistics. This will allow any type of client to connect, of which one will be our signals and transforms UI.
+6. Break out signal processor into streaming process that opens a streaming in and out set of sockets and provides a REST API to control filtering and get statistics. This will allow any type of client to connect, of which one will be our signals and transforms UI.
 
