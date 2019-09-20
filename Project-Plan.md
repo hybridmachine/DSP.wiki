@@ -10,4 +10,5 @@
 5. Implement notch filtering for FFT
 
 6. Break out signal processor into streaming process that opens a streaming in and out set of sockets and provides a REST API to control filtering and get statistics. This will allow any type of client to connect, of which one will be our signals and transforms UI.
+![DSP Service Data Flow Overview](https://www.lucidchart.com/publicSegments/view/27ce2d5c-5bb5-471f-bb56-74f87d61a74f/image.png)
 
